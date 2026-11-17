@@ -40,7 +40,7 @@ Use their current versions. The template controls plan structure and the SOP con
 ## Preserve Subject Identity
 
 - The Biz-Plan belongs to the same subject and authoritative Z-Knowledge database as the related Brief unless an approved routing exception applies.
-- Carry forward the approved subject identity, Name-Key, Knowledge Family, Knowledge Lane, and six-digit Topic Identifier from the Brief. The Biz-Plan must receive its own complete allocator-issued Z-Code.
+- Keep the Brief's Name-Key and Knowledge-Lane when the Biz-Plan is for the same client, product, venture, or work area. Reuse the Brief's Topic-Identifier when the Biz-Plan covers the same subject. For a distinct subject within that lane, check its existing topics and use the matching Topic-Identifier or request a new one. The Biz-Plan gets its own complete allocator-issued Z-Code.
 - If the correct Brief, database, identity, or existing Biz-Plan cannot be confirmed, stop before creating a second source of truth and report what must be resolved.
 
 ## Hand Off Publishing
@@ -51,7 +51,7 @@ Provide that handoff with:
 
 - the related Brief and target database;
 - whether to create or update the Biz-Plan;
-- the approved Name-Key and shared family, lane, and Topic Identifier;
+- the approved Name-Key, Knowledge-Family, Knowledge-Lane, and the Topic-Identifier selected for the Biz-Plan;
 - the requirement for the Biz-Plan's own complete allocator-issued Z-Code;
 - the completed plan content and work mode;
 - related records and sources to link;
