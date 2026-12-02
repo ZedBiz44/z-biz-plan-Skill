@@ -14,7 +14,7 @@ Use the native Notion connector to fetch templates and the publishing skill to w
 
 ## ZedBiz Notion Outputs
 
-Use the live Record SOP and `z-notion-knowledge-publish` for authorized Notion outputs. Source Quick Swipes may stay uncoded indefinitely; a substantive map, collection, research record or Biz-Plan outside Quick Swipes follows normal governed-code or outside-agent rules. Preserve source captures when copying material with source links. Do not force an unavailable wiki or allocator stage onto an otherwise authorized Quick Swipe. Description remains optional; use live fields and status options.
+Use the live Record SOP and `z-notion-knowledge-publish` for authorized Notion outputs. Source Quick-Swipes may stay uncoded indefinitely; a substantive map, collection, research record or Biz-Plan outside Quick-Swipes follows normal governed-code or outside-agent rules. Preserve source captures when copying material with source links. Do not force an unavailable wiki or allocator stage onto an otherwise authorized Quick Swipe. Description remains optional; use live fields and status options.
 
 ## Confirm This Is Planning Work
 
