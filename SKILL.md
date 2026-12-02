@@ -12,6 +12,10 @@ For an ordinary planning request, produce a useful draft from the supplied evide
 For a governed Notion Biz-Plan, apply the Brief, subject identity, template and allocator rules below before publishing. A missing Brief or allocator holds that publication, not useful draft preparation. Brief and Research below name record types, not assumed installed skills.
 Use the native Notion connector to fetch templates and the publishing skill to write authorized records. Drafting a plan does not authorize implementation, Asana creation, spending or publication.
 
+## ZedBiz Notion Outputs
+
+Use the live Record SOP and `z-notion-knowledge-publish` for authorized Notion outputs. Source Quick Swipes may stay uncoded indefinitely; a substantive map, collection, research record or Biz-Plan outside Quick Swipes follows normal governed-code or outside-agent rules. Preserve source captures when copying material with source links. Do not force an unavailable wiki or allocator stage onto an otherwise authorized Quick Swipe. Description remains optional; use live fields and status options.
+
 ## Confirm This Is Planning Work
 
 - Use Biz-Plan when the intended result is an executable business, marketing, and action plan.
