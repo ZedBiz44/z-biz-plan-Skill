@@ -1,6 +1,13 @@
 # Z Biz Plan
 
-This repository is the technical source of truth for `z-biz-plan`, a lean decision framework that turns an existing Z-Knowledge Brief and supporting evidence into a practical business, marketing, and action plan.
+This repository is the technical source of truth for `z-biz-plan`, a lean decision framework that turns supplied evidence or an existing Z-Knowledge Brief into a practical business, marketing, and action plan.
+
+## Maintained Notion SOP
+
+- [📈 Z-Biz-Plan-Skill-SOP](https://app.notion.com/p/3c9a3e33d5818155b977dec008212f07)
+
+Notion maintains the operating SOP; this repository maintains the skill files and supporting resources. Read the complete current skill folder, including the references required by the task. GitHub publication does not prove installation or a live runtime test.
+
 
 ## When To Use This Skill
 
@@ -20,7 +27,7 @@ This repository is the technical source of truth for `z-biz-plan`, a lean decisi
 - [Biz-Plan Template SOP](https://app.notion.com/p/3a2a3e33d581810a8080dc4d30104419) controls the full working procedure.
 - `SKILL.md` contains the runtime decision rules and handoff.
 
-The skill must read the current Notion template and SOP before drafting or updating a plan.
+Read the current Notion template and SOP for the requested planning work. Useful ordinary drafts may start from supplied evidence without an existing Brief; governed publication still follows the identity and publishing requirements.
 
 ## Repository Contents
 
