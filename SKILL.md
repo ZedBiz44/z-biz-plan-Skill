@@ -5,10 +5,10 @@ description: "Turn a Z-Knowledge Brief and evidence into a practical business, m
 
 # Z Biz Plan
 
-Turn supplied evidence or an approved Z-Knowledge Brief into the smallest useful plan for the current decision and work mode.
+Turn supplied evidence or an approved Z-Knowledge Brief into a practical business, marketing and action plan.
 
-## Draft and governed-record modes
-For an ordinary planning request, produce a useful draft from the supplied evidence even when there is no existing Z-Knowledge Brief. Clearly separate assumptions and proposed figures from verified facts. Use a concise plan unless the decision requires a full one.
+## Draft and governed records
+For an ordinary planning request, produce a useful draft from the supplied evidence even when there is no existing Z-Knowledge Brief. Clearly separate assumptions and proposed figures from verified facts. For venture Biz-Plans, complete all applicable template sections. Write a partial plan only when Jack or the assignment asks for one.
 For a governed Notion Biz-Plan, apply the Brief, subject identity, template and allocator rules below before publishing. A missing Brief or allocator holds that publication, not useful draft preparation. Brief and Research below name record types, not assumed installed skills.
 Use the native Notion connector to fetch templates and the publishing skill to write authorized records. Drafting a plan does not authorize implementation, Asana creation, spending or publication.
 
@@ -44,11 +44,11 @@ Also read the [Venture-Plan-Setup-Implementation-SOP](https://app.notion.com/p/4
 - For venture work, the Venture Brief and Assets-Record come first. Build or update the Biz-Plan from them plus research.
 - Page meta follows the publishing skill: plain date lines at the top, newest first, with the original Date line last. No Old Meta, Replaced by or other filing notes in the body.
 
-## Build Only What The Decision Needs
+## Follow The Template For The Assignment
 
-- State the decision or result the plan must support and choose Research, Planning, Implementation, or Review mode.
+- Follow the current Biz-Plan Template and SOP section by section. Do not run a mandatory planning-mode process for venture Biz-Plans.
 - Use the related Brief, approved research, sources, decisions, and linked records as inputs.
-- Complete only the sections required for the current mode and decision. Go deeper when cost, risk, uncertainty, or reversibility justifies it.
+- Complete all applicable sections based on the venture and the assignment. Write a partial plan only when Jack or the assignment asks for specific sections.
 - Distinguish confirmed facts, assumptions, missing research, planned actions, completed work, and measured results using the labels defined by the current template and SOP.
 - Keep the plan practical. Identify the immediate decision, next actions, owners, deadlines, success measures, decision thresholds, and material risks.
 - Do not invent facts, sources, financial figures, customer evidence, completed work, or results to fill the template.
@@ -69,7 +69,7 @@ Provide that handoff with:
 - whether to create or update the Biz-Plan;
 - the approved Name-Key, Knowledge-Family, Knowledge-Lane, and the Topic-Identifier selected for the Biz-Plan;
 - the requirement for the Biz-Plan's own complete allocator-issued Z-Code;
-- the completed plan content and work mode;
+- the completed plan content and whether it is a full or a requested partial plan;
 - related records and sources to link;
 - unresolved assumptions, risks, or routing questions.
 

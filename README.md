@@ -12,7 +12,7 @@ Notion maintains the operating SOP; this repository maintains the skill files an
 ## When To Use This Skill
 
 - Create or update an executable business, marketing, validation, or action plan.
-- Advance an approved Z-Knowledge Brief into Research, Planning, Implementation, or Review mode.
+- Turn an approved Z-Knowledge Brief into a practical Biz-Plan using the current template and SOP.
 - Convert evidence and decisions into owners, deadlines, measures, risks, and next actions.
 
 ## When Not To Use It
