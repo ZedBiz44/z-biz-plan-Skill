@@ -32,6 +32,18 @@ Before drafting or updating a governed Notion Biz-Plan, read:
 
 Use their current versions. The template controls plan structure and the SOP controls the detailed working procedure; do not copy either into this skill.
 
+Also read the [Venture-Plan-Setup-Implementation-SOP](https://app.notion.com/p/43ca3e33d58181f68c50eeed4d9193ff) and the [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) for venture work.
+
+## Follow The Current Template Rules
+
+- Use the template's section names and headings only. Put each fact under its proper heading once. Use the sections that apply.
+- Write with bullets and sub-bullets. Start each main bullet with a bold label ending in a colon. Keep sub-bullets short, about one line. Nest deeper when a detail needs its own list. No long paragraphs, tables, numbered lists or em dashes.
+- Add a purple AI Suggestions label at the end of every content section except Related Records & Notes. Put 2 to 5 short purple ideas under it. These are options only; Jack decides what to keep, change or drop.
+- When Jack accepts an idea, move it into that section as a normal bullet. Do not leave it in purple.
+- Separate verified facts, Jack's decisions, assumptions and AI suggestions. Keep meaningful business figures, targets and projections. Proposed numbers must be clearly marked for Jack to confirm.
+- For venture work, the Venture Brief and Assets-Record come first. Build or update the Biz-Plan from them plus research.
+- Page meta follows the publishing skill: plain date lines at the top, newest first, with the original Date line last. No Old Meta, Replaced by or other filing notes in the body.
+
 ## Build Only What The Decision Needs
 
 - State the decision or result the plan must support and choose Research, Planning, Implementation, or Review mode.
