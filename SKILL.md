@@ -44,6 +44,12 @@ Also read the [Venture-Plan-Setup-Implementation-SOP](https://app.notion.com/p/4
 - For venture work, the Venture Brief and Assets-Record come first. Build or update the Biz-Plan from them plus research.
 - Page meta follows the publishing skill: plain date lines at the top, newest first, with the original Date line last. No Old Meta, Replaced by or other filing notes in the body.
 
+## Venture dashboard summary
+
+- In a working Notion venture Biz-Plan, reuse or create the original synced summary near the top. Verify it belongs to this plan before editing. Keep the summary separate from AI Suggestions.
+- Cover the goal, marketing assets, promotions, offers, money, measured results and next check. Include the reviewer and date. Keep unknowns clear.
+- Body edits do not update the summary. Review it after relevant changes. Update the original and check its saved wording and full plan link on any connected dashboard under [Venture-Dashboard-SOP](https://app.notion.com/p/448a3e33d5818185aaeae100a5864d25). Leave the master unchanged.
+
 ## Follow The Template For The Assignment
 
 - Follow the current Biz-Plan Template and SOP section by section. Do not run a mandatory planning-mode process for venture Biz-Plans.
